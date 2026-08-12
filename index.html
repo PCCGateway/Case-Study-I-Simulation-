@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theory in Action: The Gig Economy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Module Two • Major Theoretical Perspectives</p>
+      <h1>Theory in Action</h1>
+      <h2>The Gig Economy: Uber Drivers and the Changing Nature of Work</h2>
+      <p class="intro">You will examine the same situation through four sociological lenses. Your goal is not to find one “correct” theory, but to notice how each theory changes what you see, what questions you ask, and what solutions you might propose.</p>
+      <button class="primary" onclick="goTo('case')">Begin Simulation</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="case" class="screen">
+      <div class="card">
+        <span class="step">Part 1 • Meet Maria</span>
+        <h2>Maria's Workday</h2>
+        <p>Maria is a 34-year-old single mother who drives for Uber in Los Angeles. She works 50–60 hours per week but has no employer-provided health insurance, paid sick leave, or retirement benefits.</p>
+        <p>Uber classifies Maria as an <strong>independent contractor</strong> rather than an employee. She appreciates being able to set her own hours around her children’s school schedule, but after paying for gas, car maintenance, and insurance, she earns about <strong>$12 per hour</strong>.</p>
+        <p>Maria recently tried to organize with other drivers to demand better pay and benefits. Soon afterward, she noticed that the app seemed to offer her fewer rides. Uber executives describe the platform as a way to <strong>“empower” workers through flexibility and entrepreneurial opportunity.</strong></p>
+
+        <div class="decision-box">
+          <h3>Your Initial Reaction</h3>
+          <p>Before applying theory, what stands out to you most?</p>
+          <label><input type="radio" name="initial" value="The flexibility Maria has as a worker"> The flexibility Maria has as a worker</label>
+          <label><input type="radio" name="initial" value="The unequal power between Uber and Maria"> The unequal power between Uber and Maria</label>
+          <label><input type="radio" name="initial" value="The language used to describe Maria's work"> The language used to describe Maria's work</label>
+          <label><input type="radio" name="initial" value="The pressure of combining paid work and family responsibilities"> The pressure of combining paid work and family responsibilities</label>
+          <label><input type="radio" name="initial" value="Something else"> Something else</label>
+          <textarea id="initialWhy" placeholder="Briefly explain why this stood out to you."></textarea>
+        </div>
+        <button class="primary" onclick="saveInitial()">Continue</button>
+      </div>
+    </section>
+
+    <section id="functionalism" class="screen hidden">
+      <div class="card theory functionalism">
+        <span class="step">Part 2 • Lens One</span>
+        <h2>Functionalism: What function does the gig economy serve?</h2>
+        <p><strong>Functionalism</strong> looks at how different parts of society work together to create stability, meet social needs, and keep society functioning.</p>
+
+        <div class="scenario">
+          <h3>New Information</h3>
+          <p>Thousands of riders rely on Uber to get to work, medical appointments, airports, and social activities. Some drivers value flexible schedules, and the platform creates an income option for people who may not want or be able to work a traditional 9-to-5 job.</p>
+        </div>
+
+        <fieldset>
+          <legend>Which question sounds most like a functionalist?</legend>
+          <label><input type="radio" name="funcMC" value="How does ride-sharing meet transportation and employment needs in society?"> How does ride-sharing meet transportation and employment needs in society?</label>
+          <label><input type="radio" name="funcMC" value="Who owns the platform and controls the profits?"> Who owns the platform and controls the profits?</label>
+          <label><input type="radio" name="funcMC" value="What does the word partner mean to Maria?"> What does the word “partner” mean to Maria?</label>
+          <label><input type="radio" name="funcMC" value="How does gender shape unpaid caregiving expectations?"> How does gender shape unpaid caregiving expectations?</label>
+        </fieldset>
+
+        <label class="prompt">From a functionalist perspective, identify <strong>one function</strong> and <strong>one possible dysfunction</strong> of the gig economy.</label>
+        <textarea id="funcResponse" placeholder="Function: ...&#10;Dysfunction: ..."></textarea>
+
+        <div class="concept-bank">
+          <strong>Concept Bank:</strong> social stability • function • dysfunction • interdependence • adaptation • institutions
+        </div>
+
+        <button class="secondary" onclick="goTo('case')">Back</button>
+        <button class="primary" onclick="saveTheory('functionalism')">Next Lens</button>
+      </div>
+    </section>
+
+    <section id="conflict" class="screen hidden">
+      <div class="card theory conflict">
+        <span class="step">Part 3 • Lens Two</span>
+        <h2>Conflict Theory: Who has power?</h2>
+        <p><strong>Conflict theory</strong> focuses on inequality, competition over resources, and differences in power between social groups.</p>
+
+        <div class="scenario">
+          <h3>New Information</h3>
+          <p>Uber controls the app, determines how rides are distributed, sets many of the rules of the platform, and can change payment systems. Drivers provide their own cars and absorb many work-related expenses.</p>
+        </div>
+
+        <fieldset>
+          <legend>Which detail would a conflict theorist be most likely to investigate?</legend>
+          <label><input type="radio" name="confMC" value="How profits and decision-making power are distributed between the company and drivers"> How profits and decision-making power are distributed between the company and drivers</label>
+          <label><input type="radio" name="confMC" value="How ride-sharing helps cities move people efficiently"> How ride-sharing helps cities move people efficiently</label>
+          <label><input type="radio" name="confMC" value="How Maria defines herself as an entrepreneur"> How Maria defines herself as an entrepreneur</label>
+          <label><input type="radio" name="confMC" value="How family members talk about Maria's job"> How family members talk about Maria’s job</label>
+        </fieldset>
+
+        <label class="prompt">Explain the power relationship between Uber and Maria. Who controls the resources, rules, and risks?</label>
+        <textarea id="confResponse" placeholder="A conflict theorist might argue that..."></textarea>
+
+        <div class="concept-bank">
+          <strong>Concept Bank:</strong> power • inequality • resources • labor • class • exploitation • control
+        </div>
+
+        <button class="secondary" onclick="goTo('functionalism')">Back</button>
+        <button class="primary" onclick="saveTheory('conflict')">Next Lens</button>
+      </div>
+    </section>
+
+    <section id="symbolic" class="screen hidden">
+      <div class="card theory symbolic">
+        <span class="step">Part 4 • Lens Three</span>
+        <h2>Symbolic Interactionism: What does the work mean?</h2>
+        <p><strong>Symbolic interactionism</strong> focuses on everyday interactions, language, identity, labels, and the meanings people attach to social experiences.</p>
+
+        <div class="scenario">
+          <h3>Look at the Labels</h3>
+          <div class="label-grid">
+            <button onclick="selectLabel(this, 'independent contractor')">Independent Contractor</button>
+            <button onclick="selectLabel(this, 'partner')">Partner</button>
+            <button onclick="selectLabel(this, 'employee')">Employee</button>
+            <button onclick="selectLabel(this, 'entrepreneur')">Entrepreneur</button>
+            <button onclick="selectLabel(this, 'gig worker')">Gig Worker</button>
+            <button onclick="selectLabel(this, 'ride-share driver')">Ride-Share Driver</button>
+          </div>
+          <p id="labelFeedback">Choose a label to examine how language can shape identity and expectations.</p>
+        </div>
+
+        <label class="prompt">How might calling Maria a <strong>“partner”</strong> or <strong>“independent contractor”</strong> shape how she, customers, or the public understand her work?</label>
+        <textarea id="symResponse" placeholder="These labels may influence..."></textarea>
+
+        <div class="concept-bank">
+          <strong>Concept Bank:</strong> meaning • labels • identity • interaction • symbols • definition of the situation
+        </div>
+
+        <button class="secondary" onclick="goTo('conflict')">Back</button>
+        <button class="primary" onclick="saveTheory('symbolic')">Next Lens</button>
+      </div>
+    </section>
+
+    <section id="feminist" class="screen hidden">
+      <div class="card theory feminist">
+        <span class="step">Part 5 • Lens Four</span>
+        <h2>Feminist Theory: How do gender and caregiving shape work?</h2>
+        <p><strong>Feminist theory</strong> examines how gender, inequality, institutions, and social expectations shape people's opportunities and experiences.</p>
+
+        <div class="scenario">
+          <h3>New Information</h3>
+          <p>Maria chooses gig work partly because she needs to pick up her children from school and manage family responsibilities. A traditional schedule may offer benefits, but it could also make caregiving more difficult.</p>
+        </div>
+
+        <fieldset>
+          <legend>Which question best reflects a feminist perspective?</legend>
+          <label><input type="radio" name="femMC" value="How do gendered caregiving expectations influence Maria's employment choices?"> How do gendered caregiving expectations influence Maria’s employment choices?</label>
+          <label><input type="radio" name="femMC" value="How does Uber help the transportation system operate?"> How does Uber help the transportation system operate?</label>
+          <label><input type="radio" name="femMC" value="How do drivers create shared meanings through everyday interactions?"> How do drivers create shared meanings through everyday interactions?</label>
+          <label><input type="radio" name="femMC" value="How does technology increase efficiency?"> How does technology increase efficiency?</label>
+        </fieldset>
+
+        <label class="prompt">How might Maria’s experience be shaped by the relationship between <strong>paid labor</strong> and <strong>unpaid caregiving</strong>?</label>
+        <textarea id="femResponse" placeholder="A feminist theorist might focus on..."></textarea>
+
+        <div class="concept-bank">
+          <strong>Concept Bank:</strong> gender • caregiving • inequality • paid labor • unpaid labor • opportunity • institutions
+        </div>
+
+        <button class="secondary" onclick="goTo('symbolic')">Back</button>
+        <button class="primary" onclick="saveTheory('feminist')">Continue</button>
+      </div>
+    </section>
+
+    <section id="institutions" class="screen hidden">
+      <div class="card">
+        <span class="step">Part 6 • Zoom Out</span>
+        <h2>Institutions in Maria's Life</h2>
+        <p>Maria’s experience is not only about an individual job choice. Select the institutions that shape her situation, then explain how they intersect.</p>
+
+        <div class="check-grid">
+          <label><input type="checkbox" name="institutions" value="Family"> Family</label>
+          <label><input type="checkbox" name="institutions" value="Economy"> Economy</label>
+          <label><input type="checkbox" name="institutions" value="Government"> Government</label>
+          <label><input type="checkbox" name="institutions" value="Education"> Education</label>
+          <label><input type="checkbox" name="institutions" value="Healthcare"> Healthcare</label>
+          <label><input type="checkbox" name="institutions" value="Technology"> Technology</label>
+        </div>
+
+        <label class="prompt">Choose at least two institutions and explain how they connect in Maria’s experience.</label>
+        <textarea id="institutionResponse" placeholder="For example, family and the economy intersect because..."></textarea>
+
+        <button class="secondary" onclick="goTo('feminist')">Back</button>
+        <button class="primary" onclick="saveInstitutions()">Continue</button>
+      </div>
+    </section>
+
+    <section id="matrix" class="screen hidden">
+      <div class="card wide">
+        <span class="step">Part 7 • Compare the Lenses</span>
+        <h2>Theoretical Application Matrix</h2>
+        <p>Complete the chart in your own words. Think about what each perspective notices first and what kind of change it might support.</p>
+
+        <div class="matrix-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Perspective</th>
+                <th>Main Focus</th>
+                <th>Key Concept(s)</th>
+                <th>Possible Solution or Response</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Functionalism</th>
+                <td><textarea id="mFuncFocus"></textarea></td>
+                <td><textarea id="mFuncConcept"></textarea></td>
+                <td><textarea id="mFuncSolution"></textarea></td>
+              </tr>
+              <tr>
+                <th>Conflict Theory</th>
+                <td><textarea id="mConfFocus"></textarea></td>
+                <td><textarea id="mConfConcept"></textarea></td>
+                <td><textarea id="mConfSolution"></textarea></td>
+              </tr>
+              <tr>
+                <th>Symbolic Interactionism</th>
+                <td><textarea id="mSymFocus"></textarea></td>
+                <td><textarea id="mSymConcept"></textarea></td>
+                <td><textarea id="mSymSolution"></textarea></td>
+              </tr>
+              <tr>
+                <th>Feminist Theory</th>
+                <td><textarea id="mFemFocus"></textarea></td>
+                <td><textarea id="mFemConcept"></textarea></td>
+                <td><textarea id="mFemSolution"></textarea></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <button class="secondary" onclick="goTo('institutions')">Back</button>
+        <button class="primary" onclick="saveMatrix()">Continue</button>
+      </div>
+    </section>
+
+    <section id="debate" class="screen hidden">
+      <div class="card">
+        <span class="step">Part 8 • Make the Argument</span>
+        <h2>Opportunity, Exploitation, or Both?</h2>
+        <p>Choose the position that best reflects your current thinking. You can revise your thinking later.</p>
+
+        <div class="choice-cards">
+          <label><input type="radio" name="debate" value="Mostly creates opportunity"><span><strong>Mostly creates opportunity</strong><br>Flexibility, access to income, consumer convenience, innovation.</span></label>
+          <label><input type="radio" name="debate" value="Mostly exploits workers"><span><strong>Mostly exploits workers</strong><br>Low pay, limited protections, unequal control, workers absorb costs and risks.</span></label>
+          <label><input type="radio" name="debate" value="It does both"><span><strong>It does both</strong><br>The same system may provide flexibility while also creating new forms of insecurity.</span></label>
+        </div>
+
+        <label class="prompt">Defend your position using at least <strong>one sociological theory</strong>.</label>
+        <textarea id="debateResponse" placeholder="I would argue that... From a ______ perspective..."></textarea>
+
+        <button class="secondary" onclick="goTo('matrix')">Back</button>
+        <button class="primary" onclick="saveDebate()">Continue</button>
+      </div>
+    </section>
+
+    <section id="research" class="screen hidden">
+      <div class="card">
+        <span class="step">Part 9 • Research Connection</span>
+        <h2>Connect Theory to a Current Article</h2>
+        <p>Find one recent news article about gig workers, ride-share drivers, delivery workers, independent contractors, or platform labor.</p>
+
+        <label>Article title</label>
+        <input id="articleTitle" type="text" placeholder="Title of article">
+
+        <label>News source</label>
+        <input id="articleSource" type="text" placeholder="Source">
+
+        <label>Article link</label>
+        <input id="articleLink" type="url" placeholder="https://...">
+
+        <label>Publication date</label>
+        <input id="articleDate" type="date">
+
+        <label>Which theoretical perspective does the article most closely reflect?</label>
+        <select id="articleTheory">
+          <option value="">Select one</option>
+          <option>Functionalism</option>
+          <option>Conflict Theory</option>
+          <option>Symbolic Interactionism</option>
+          <option>Feminist Theory</option>
+        </select>
+
+        <label class="prompt">What does the article emphasize that makes you connect it to this theory?</label>
+        <textarea id="articleAnalysis"></textarea>
+
+        <label class="prompt">Now choose a different theory. How would that theory frame the same story differently?</label>
+        <textarea id="articleReframe"></textarea>
+
+        <button class="secondary" onclick="goTo('debate')">Back</button>
+        <button class="primary" onclick="saveResearch()">Continue</button>
+      </div>
+    </section>
+
+    <section id="reflection" class="screen hidden">
+      <div class="card">
+        <span class="step">Part 10 • Reflection</span>
+        <h2>Apply Sociology Beyond the Case</h2>
+        <p>Interview someone who works in the gig economy <em>or</em> someone who regularly uses services such as Uber, DoorDash, Instacart, Lyft, or TaskRabbit.</p>
+
+        <label>Who did you talk to? Do not include private information.</label>
+        <input id="interviewPerson" type="text" placeholder="Example: family member who drives for DoorDash">
+
+        <label>What was one important point they shared?</label>
+        <textarea id="interviewPoint"></textarea>
+
+        <label>Apply Theory #1</label>
+        <select id="interviewTheory1">
+          <option value="">Select theory</option>
+          <option>Functionalism</option>
+          <option>Conflict Theory</option>
+          <option>Symbolic Interactionism</option>
+          <option>Feminist Theory</option>
+        </select>
+        <textarea id="interviewAnalysis1" placeholder="Use this theory to analyze the person's experience or attitude."></textarea>
+
+        <label>Apply Theory #2</label>
+        <select id="interviewTheory2">
+          <option value="">Select theory</option>
+          <option>Functionalism</option>
+          <option>Conflict Theory</option>
+          <option>Symbolic Interactionism</option>
+          <option>Feminist Theory</option>
+        </select>
+        <textarea id="interviewAnalysis2" placeholder="How does this second theory help you notice something different?"></textarea>
+
+        <button class="secondary" onclick="goTo('research')">Back</button>
+        <button class="primary" onclick="saveReflection()">Final Reflection</button>
+      </div>
+    </section>
+
+    <section id="final" class="screen hidden">
+      <div class="card">
+        <span class="step">Part 11 • Final Analysis</span>
+        <h2>Which Lens Helps Most?</h2>
+
+        <label>Which perspective do you find most useful for understanding Maria’s situation?</label>
+        <select id="bestTheory">
+          <option value="">Select theory</option>
+          <option>Functionalism</option>
+          <option>Conflict Theory</option>
+          <option>Symbolic Interactionism</option>
+          <option>Feminist Theory</option>
+          <option>A combination of perspectives</option>
+        </select>
+
+        <label class="prompt">Explain why. Refer to specific evidence from the case.</label>
+        <textarea id="bestTheoryWhy"></textarea>
+
+        <label class="prompt">How did using multiple theories change or complicate your first reaction to Maria’s situation?</label>
+        <textarea id="metacog"></textarea>
+
+        <label>Your name</label>
+        <input id="studentName" type="text" placeholder="Name">
+
+        <button class="secondary" onclick="goTo('reflection')">Back</button>
+        <button class="primary" onclick="finishSimulation()">Generate My Summary</button>
+      </div>
+    </section>
+
+    <section id="summary" class="screen hidden">
+      <div class="card wide">
+        <span class="step">Complete</span>
+        <h2>Your Sociology Case Study Summary</h2>
+        <p>Review your responses. Use the buttons below to print/save as a PDF or download a text copy for submission.</p>
+        <div id="summaryContent" class="summary"></div>
+        <div class="button-row no-print">
+          <button class="secondary" onclick="goTo('final')">Edit Responses</button>
+          <button class="primary" onclick="window.print()">Print / Save as PDF</button>
+          <button class="primary" onclick="downloadSummary()">Download Text Summary</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Theory in Action • Major Theoretical Perspectives</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
